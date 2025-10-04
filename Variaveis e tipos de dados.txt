@@ -1,0 +1,20 @@
+Data Types:
+number
+	infinity
+	NaN
+string
+boolean
+null
+undefined
+object
+	Array
+function
+
+typeOf serve para para exibir o tipo da variavel ex:
+
+var n = 200
+typeof n
+> 'number'
+var s = 'oi'
+typeof s 
+> string
